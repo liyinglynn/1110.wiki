@@ -1,5 +1,6 @@
+
+![](http://o722q9mhf.bkt.clouddn.com/888.PNG)
 Welcome to the Lynn wiki~
-## Have a  nice day! 
 ### 
   我叫Lynn，20岁，天蝎座
 
@@ -14,4 +15,4 @@ Welcome to the Lynn wiki~
   一直在路上
 
   nice to meet u
-
+## Have a  nice day! 
